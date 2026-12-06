@@ -1,7 +1,1 @@
-<p align="center">
-  <img src="./banner.jpg" alt="Sanchit Agarwal - Creative Developer Banner" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./console.svg" alt="Sanchit's System Console Diagnostics" width="100%" />
-</p>
+<img width="792" height="281" alt="Github profile" src="https://github.com/user-attachments/assets/b4d700e5-5e00-428b-aa91-d2edbd8d3316" />
