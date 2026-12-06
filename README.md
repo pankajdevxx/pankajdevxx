@@ -1,1 +1,5 @@
-<img width="792" height="281" alt="Github profile" src="https://github.com/user-attachments/assets/b4d700e5-5e00-428b-aa91-d2edbd8d3316" />
+<div align="center">
+  <img src="./image_cc2b88.jpg" alt="Pankaj Kumar Patwa Developer Banner" width="100%" />
+  <br /><br />
+  <img src="./readme ai.svg" alt="AI Robot Animated Banner" width="100%" />
+</div>
